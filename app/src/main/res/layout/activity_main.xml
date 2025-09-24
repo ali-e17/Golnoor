@@ -1,0 +1,269 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="14dp">
+
+            <!-- لوگوی شرکت سمت چپ -->
+            <ImageView
+                android:id="@+id/logoImage"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="-8dp"
+                android:src="@drawable/logo"
+                android:layout_marginStart="8dp"
+                android:contentDescription="لوگو"
+                android:scaleType="fitCenter" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/btnGoToChangePassword"
+                android:layout_width="64dp"
+                android:layout_height="48dp"
+                android:src="@drawable/baseline_settings_24"
+                android:background="@drawable/rounded_setting_button"
+                android:contentDescription="تنظیمات"
+                android:layout_gravity="end"
+                android:layout_margin="8dp"
+                android:scaleType="centerInside"
+                app:tint="@android:color/black" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label1_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 1" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label1_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+
+
+        <SeekBar
+            android:id="@+id/seekBar1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:max="100"
+            android:maxHeight="6dp"
+            android:minHeight="6dp"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:progressTint="#000000"
+            android:thumbTint="#000000"
+            android:thumb="@drawable/baseline_circle_24"
+            app:thumbRadius="20dp"
+            />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label2_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 2" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label2_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar2" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 3 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label3_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 3" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label3_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar3" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 4 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label4_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 4" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label4_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar4" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 5 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label5_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 5" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label5_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar5" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 6 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label6_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 6" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label6_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar6" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 7 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label7_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 7" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label7_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar7" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 8 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label8_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 8" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label8_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar8" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 9 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label9_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 9" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label9_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar9" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- SLIDER 10 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <TextView android:id="@+id/label10_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Slider 10" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/label10_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="0" android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekBar10" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:layout_marginBottom="14dp"
+            android:progressTint="#000000" android:thumbTint="#000000"
+            android:progressDrawable="@drawable/custom_seekbar"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:thumb="@drawable/baseline_circle_24"
+            />
+
+        <!-- BUTTON -->
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="ارسال"
+            android:layout_marginTop="36dp"
+            android:background="@drawable/rounded_button"
+            android:textStyle="bold"
+            />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:layout_marginTop="40dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/footerImage"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:src="@drawable/andromeda"
+                android:scaleType="fitXY"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintDimensionRatio="16:9"
+                app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.RoundedCorners" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    </LinearLayout>
+</ScrollView>

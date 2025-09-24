@@ -1,0 +1,34 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- خط پس‌زمینه (Background) -->
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="7dp" />
+            <solid android:color="#CCCCCC" />
+            <size android:height="8dp" />  <!-- ضخامت کمی بیشتر از عادی -->
+        </shape>
+    </item>
+
+    <!-- خط پر شده (Progress) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <corners android:radius="7dp" />
+                <solid android:color="#000000" />
+                <size android:height="8dp" />  <!-- ضخامت کمی بیشتر از عادی -->
+            </shape>
+        </clip>
+    </item>
+
+    <!-- خط ثانویه (Secondary Progress) -->
+    <item android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape>
+                <corners android:radius="7dp" />
+                <solid android:color="#888888" />
+                <size android:height="8dp" />  <!-- ضخامت کمی بیشتر از عادی -->
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

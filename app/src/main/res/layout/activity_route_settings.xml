@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+
+    >
+
+    <EditText
+        android:id="@+id/ipInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="IP:Port"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"
+        android:textStyle="bold"
+        />
+
+    <EditText
+        android:id="@+id/pathInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Path"
+        android:inputType="text"
+        android:layout_marginBottom="24dp"
+        android:textStyle="bold"
+        />
+
+    <Button
+        android:id="@+id/btnSaveRoute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ذخیره مسیر"
+        android:background="@drawable/rounded_button"
+        android:textColor="@color/button_text_selector"
+        android:textStyle="bold"
+        />
+</LinearLayout>

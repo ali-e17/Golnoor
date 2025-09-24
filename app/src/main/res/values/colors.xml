@@ -1,0 +1,10 @@
+<resources>
+    <!-- رنگ‌های کلیدی -->
+    <color name="textPrimaryDark">#000000</color> <!-- یا هر رنگ دلخواه در حالت روشن -->
+    <color name="backgroundDark">#121212</color>
+    <color name="backgroundLight">#FFFFFF</color>
+    <color name="textPrimaryLight">#212121</color>
+    <color name="grayButton">#000000</color> <!-- ← خاکستری روشن -->
+    <color name="black">#000000</color>
+    <color name="buttontext">#ffffff</color>
+</resources>

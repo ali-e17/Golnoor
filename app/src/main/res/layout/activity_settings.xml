@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    >
+
+
+
+    <Button
+        android:id="@+id/btnGoToChangePassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔒 تغییر رمز عبور"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/rounded_button"
+        android:textStyle="bold"
+        />
+
+    <Button
+        android:id="@+id/btnGoToPathSettings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌐 تنظیم مسیر "
+        android:background="@drawable/rounded_button"
+        android:textStyle="bold"
+        />
+</LinearLayout>
